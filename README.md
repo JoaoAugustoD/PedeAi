@@ -3,13 +3,13 @@ Aplicativo de delivery de comida
 
 [README.md](https://github.com/user-attachments/files/35819526/README.md)
 
-# 🍽️ PedeAí
+ 🍽️ PedeAí
 
 > Aplicativo de delivery de comida que conecta restaurantes locais a clientes e entregadores.
 
-**Aluno(a):** Seu Nome Completo
-**Curso:** Fatec — Disciplina de Engenharia de Software
-**Semestre:** 2026/2
+Aluno(a): João Augusto David Carvalho
+Curso:** Fatec — Disciplina de Engenharia de Software
+Semestre: Segundo semestre de 2026
 
 ---
 
